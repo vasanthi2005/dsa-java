@@ -2,9 +2,8 @@
 
 Count Number of Substrings -09 oct
 Beauty of all substrings -13th oct
-Rat in a Mace-26th Nov
 M Coloring problem-26th Nov
-Expression Add Operators -24th Nov
+Expression Add Operators -1st Dec
 
 ## Time & Space Complexity
 
