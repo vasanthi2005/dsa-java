@@ -2,8 +2,8 @@
 
 Count Number of Substrings -09 oct
 Beauty of all substrings -13th oct
-M Coloring problem-26th Nov
 Expression Add Operators -1st Dec
+DeleteKthNode -3rd Dec
 
 ## Time & Space Complexity
 
