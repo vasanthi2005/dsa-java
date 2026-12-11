@@ -4,6 +4,7 @@ Count Number of Substrings -09 oct
 Beauty of all substrings -13th oct
 DeleteKthNode -3rd Dec
 deleteNodeWithValueX -4th Dec
+deleteKtheelementofDLL -10th Dec
 
 ## Time & Space Complexity
 
