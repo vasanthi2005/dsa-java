@@ -2,9 +2,11 @@
 
 Count Number of Substrings -09 oct
 Beauty of all substrings -13th oct
-deleteKtheelementofDLL -10th Dec
 Reverse the list-14th Dec
 Odd Even Linked List-17th Dec
+Sort A LL of 0's 1's and 2's-22th Dec
+Remove Nth node from the back of the LL-23th Dec
+
 
 ## Time & Space Complexity
 
